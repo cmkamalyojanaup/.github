@@ -1,95 +1,321 @@
 
 <div align="center">
 
-# 🌸 CM KAMAL YOJANA UP
+# 🌸 CM Kamal Yojana UP 2026
 
-### मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना
+## मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना
 
-**महिला स्वावलंबन एवं स्वरोजगार मार्गदर्शिका**
+### ₹20,000 आर्थिक सहायता | महिला स्वरोजगार | ऑनलाइन आवेदन
 
-Women Empowerment • Self-Employment • Citizen Awareness
+[![Website](https://img.shields.io/badge/Website-cmkamalup.in-FF6600?style=for-the-badge)](https://cmkamalup.in/)
+[![Apply Online](https://img.shields.io/badge/Apply-Online-138808?style=for-the-badge)](https://cmkamalup.in/apply-online.html)
+[![Eligibility](https://img.shields.io/badge/Check-Eligibility-blue?style=for-the-badge)](https://cmkamalup.in/eligibility.html)
 
-[![Website](https://img.shields.io/badge/Website-cmkamalup.in-FF6600?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cmkamalup.in/)
-[![Citizen Guide](https://img.shields.io/badge/Citizen-Guide-138808?style=for-the-badge)](https://cmkamalup.in/about-us.html)
-![Language](https://img.shields.io/badge/Language-Hindi%20%7C%20English-blue?style=for-the-badge)
-
-[Home](https://cmkamalup.in/) •
-[Eligibility](https://cmkamalup.in/eligibility.html) •
-[Documents](https://cmkamalup.in/documents.html) •
-[Apply Online](https://cmkamalup.in/apply-online.html) •
-[Status Check](https://cmkamalup.in/cm-kamal-yojana-status-check.html)
+**स्वतंत्र नागरिक सूचना एवं मार्गदर्शन पोर्टल**
 
 </div>
 
 ---
 
 > [!IMPORTANT]
-> यह एक स्वतंत्र नागरिक सूचना एवं मार्गदर्शन परियोजना है। यह उत्तर प्रदेश सरकार की आधिकारिक वेबसाइट नहीं है।
->
-> This is an independent citizen information initiative, not an official government portal.
+> यह एक स्वतंत्र सूचना वेबसाइट है, उत्तर प्रदेश सरकार का आधिकारिक पोर्टल नहीं है। सरकारी आवेदन और अंतिम पात्रता की पुष्टि केवल आधिकारिक पोर्टल पर करें।
 
-## 🇮🇳 योजना के बारे में | About the Scheme
+## 📑 विषय सूची
 
-CM Kamal Yojana UP Guide का उद्देश्य उत्तर प्रदेश की महिलाओं को स्वरोजगार, कौशल विकास और आर्थिक आत्मनिर्भरता से संबंधित जानकारी सरल भाषा में उपलब्ध कराना है।
+- योजना क्या है?
+- योजना का संक्षिप्त विवरण
+- योजना के लाभ
+- पात्रता एवं अपात्रता
+- आवश्यक दस्तावेज
+- ऑनलाइन आवेदन प्रक्रिया
+- आवेदन की स्थिति
+- फॉर्म रिजेक्ट होने पर क्या करें?
+- महत्वपूर्ण लिंक
+- अक्सर पूछे जाने वाले प्रश्न
 
-Our platform helps citizens understand scheme benefits, eligibility requirements, documentation and application procedures.
+---
 
-## 📋 नागरिक सहायता | Citizen Services
+## CM Kamal Yojana UP 2026 क्या है?
 
-| सेवा / Service | लिंक / Access |
+मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM KAMAL Yojana) उत्तर प्रदेश की महिलाओं के आर्थिक सशक्तिकरण और स्वरोजगार को बढ़ावा देने के लिए शुरू की गई योजना है।
+
+इसके अंतर्गत पात्र महिलाओं को अपना छोटा व्यवसाय शुरू करने और आर्थिक रूप से आत्मनिर्भर बनने के लिए वित्तीय सहायता प्रदान करने की घोषणा की गई है।
+
+योजना में ₹20,000 के अनुदान के साथ निर्धारित शर्तों के अनुसार व्यवसाय के लिए बैंक ऋण सहायता का भी प्रावधान बताया गया है।
+
+## 📊 CM Kamal Yojana – Highlights
+
+| विवरण | जानकारी |
 |---|---|
-| 🏠 योजना की पूरी जानकारी | [Visit Homepage](https://cmkamalup.in/) |
-| ✅ पात्रता जांच | [Check Eligibility](https://cmkamalup.in/eligibility.html) |
-| 📄 जरूरी दस्तावेज | [Documents Checklist](https://cmkamalup.in/documents.html) |
-| 📝 ऑनलाइन आवेदन गाइड | [Application Guide](https://cmkamalup.in/apply-online.html) |
-| 🔍 आवेदन की स्थिति | [Check Status Guide](https://cmkamalup.in/cm-kamal-yojana-status-check.html) |
-| ❌ फॉर्म रिजेक्ट होने पर सहायता | [Rejection Guide](https://cmkamalup.in/form-rejected.html) |
+| योजना का नाम | मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना |
+| राज्य | उत्तर प्रदेश |
+| लाभार्थी | पात्र महिलाएं |
+| घोषित आर्थिक सहायता | ₹20,000 |
+| पहली किस्त | ₹10,000 |
+| दूसरी किस्त | ₹10,000, निर्धारित शर्तों पर |
+| व्यवसाय ऋण | ₹10 लाख तक, निर्धारित शर्तों पर |
+| आयु सीमा | 18 से 60 वर्ष |
+| भुगतान माध्यम | Direct Benefit Transfer (DBT) |
+| पंजीकरण प्रारंभ | 15 दिसंबर 2026 |
+| आवेदन का माध्यम | ऑनलाइन एवं सहायता केंद्र |
+| सरकारी वेबसाइट | [cmkamal.up.gov.in](https://cmkamal.up.gov.in/) |
+| स्वतंत्र गाइड | [cmkamalup.in](https://cmkamalup.in/) |
 
-## 🎯 हमारा उद्देश्य | Our Mission
+---
 
-- महिलाओं में स्वरोजगार के प्रति जागरूकता बढ़ाना।
-- सरकारी योजनाओं की जानकारी सरल भाषा में देना।
-- डिजिटल साक्षरता को बढ़ावा देना।
-- आवेदन संबंधी समस्याओं को समझने में सहायता करना।
-- फर्जी वेबसाइट और ऑनलाइन धोखाधड़ी से नागरिकों को जागरूक करना।
+## 🎯 योजना का मुख्य उद्देश्य
 
-## 🌐 Important Links
+- महिलाओं को आर्थिक रूप से आत्मनिर्भर बनाना।
+- ग्रामीण एवं शहरी महिलाओं में स्वरोजगार को बढ़ावा देना।
+- छोटे व्यवसाय शुरू करने में सहायता प्रदान करना।
+- महिला उद्यमिता और कौशल विकास को प्रोत्साहित करना।
+- महिलाओं के लिए आजीविका के नए अवसर विकसित करना।
+
+## 💰 CM Kamal Yojana के लाभ
+
+### 1. ₹20,000 आर्थिक सहायता
+
+घोषित योजना के अनुसार पात्र महिलाओं को दो किस्तों में कुल ₹20,000 की आर्थिक सहायता उपलब्ध कराने का प्रावधान है।
+
+| किस्त | घोषित राशि |
+|---|---:|
+| पहली किस्त | ₹10,000 |
+| दूसरी किस्त | ₹10,000 |
+| कुल अनुदान | ₹20,000 |
+
+किस्त का भुगतान पात्रता, सत्यापन और योजना की निर्धारित शर्तों पर निर्भर करेगा।
+
+### 2. व्यवसाय के लिए ऋण सहायता
+
+योजना में व्यवसाय शुरू करने या उसका विस्तार करने के लिए पहले चरण में ₹5 लाख तक और आगे निर्धारित योग्यता के आधार पर ₹10 लाख तक ऋण सहायता की घोषणा की गई है।
+
+ऋण की स्वीकृति, ब्याज संबंधी सुविधाएं और पुनर्भुगतान की शर्तें आधिकारिक नियमों तथा बैंक की प्रक्रिया के अनुसार होंगी।
+
+### 3. स्वरोजगार के संभावित विकल्प
+
+- सिलाई और कढ़ाई
+- ब्यूटी पार्लर
+- किराना दुकान
+- खाद्य सामग्री व्यवसाय
+- हस्तशिल्प
+- डेयरी व्यवसाय
+- घरेलू उत्पाद निर्माण
+- छोटे स्तर का ऑनलाइन व्यवसाय
+
+ये केवल उदाहरण हैं। अनुमत व्यवसायों की पुष्टि योजना के निर्देशों से करें।
+
+---
+
+## ✅ CM Kamal Yojana Eligibility 2026
+
+योजना का लाभ प्राप्त करने के लिए घोषित प्रमुख पात्रता शर्तें निम्नलिखित हैं:
+
+- आवेदक महिला होनी चाहिए।
+- उत्तर प्रदेश की निवासी होनी चाहिए।
+- 1 जनवरी 2027 को आयु 18 से 60 वर्ष के बीच होनी चाहिए।
+- उत्तर प्रदेश की मतदाता सूची से संबंधित शर्त पूरी करनी होगी।
+- एक परिवार से एक पात्र महिला को लाभ देने का प्रावधान है।
+- DBT प्राप्त करने के लिए आवश्यक बैंकिंग एवं आधार संबंधी शर्तें पूरी करनी होंगी।
+- आवेदिका को सरकारी पोर्टल पर निर्धारित घोषणाओं से सहमत होना होगा।
+
+👉 [विस्तृत पात्रता जानकारी देखें](https://cmkamalup.in/eligibility.html)
+
+## ❌ कौन पात्र नहीं हो सकता?
+
+- उत्तर प्रदेश से बाहर की निवासी।
+- निर्धारित आयु सीमा से बाहर की आवेदिका।
+- आयकरदाता से संबंधित अपात्रता शर्त में आने वाली आवेदिका।
+- सरकारी नौकरी या निर्वाचित पद से संबंधित अपात्रता शर्त में आने वाली आवेदिका।
+- गलत या अपूर्ण जानकारी प्रदान करने वाली आवेदिका।
+
+अंतिम पात्रता का निर्णय संबंधित सरकारी विभाग द्वारा किया जाएगा।
+
+---
+
+## 📄 CM Kamal Yojana Required Documents
+
+आवेदन करने से पहले निम्नलिखित दस्तावेज एवं विवरण तैयार रखें:
+
+- [ ] आधार कार्ड
+- [ ] वोटर आईडी कार्ड / EPIC नंबर
+- [ ] आधार से लिंक मोबाइल नंबर
+- [ ] बैंक खाता विवरण
+- [ ] बैंक पासबुक
+- [ ] फैमिली आईडी / राशन कार्ड
+- [ ] निवास संबंधी जानकारी
+- [ ] अन्य विवरण, यदि सरकारी पोर्टल मांगे
+
+सभी दस्तावेजों का अलग से अपलोड अनिवार्य हो, यह जरूरी नहीं है। वर्तमान आवेदन फॉर्म के निर्देशों का पालन करें।
+
+👉 [पूरी दस्तावेज चेकलिस्ट देखें](https://cmkamalup.in/documents.html)
+
+---
+
+## 📝 CM Kamal Yojana Online Apply 2026
+
+### ऑनलाइन आवेदन कैसे करें?
+
+**Step 1:** आधिकारिक वेबसाइट खोलें।
+
+https://cmkamal.up.gov.in/
+
+**Step 2:** स्वयं आवेदन या किसी अन्य की सहायता से आवेदन करने का विकल्प चुनें।
+
+**Step 3:** वोटर आईडी एवं संबंधित विवरण दर्ज करें।
+
+**Step 4:** आधार e-KYC की प्रक्रिया पूरी करें।
+
+**Step 5:** फैमिली आईडी और आवश्यक व्यक्तिगत जानकारी दर्ज करें।
+
+**Step 6:** पता एवं बैंक संबंधी मांगी गई जानकारी की जांच करें।
+
+**Step 7:** आवश्यक घोषणा एवं eSign की प्रक्रिया पूरी करें।
+
+**Step 8:** आवेदन जमा करें और प्राप्त आवेदन संख्या सुरक्षित रखें।
 
 <div align="center">
 
-[![Visit Website](https://img.shields.io/badge/Visit-Our%20Website-FF6600?style=for-the-badge)](https://cmkamalup.in/)
+[![Apply Now](https://img.shields.io/badge/सरकारी_पोर्टल-Apply_Now-138808?style=for-the-badge)](https://cmkamal.up.gov.in/)
 
-[![Government Portal](https://img.shields.io/badge/Government-Application%20Portal-138808?style=for-the-badge)](https://cmkamal.up.gov.in/)
-
-[![UP Government](https://img.shields.io/badge/Uttar%20Pradesh-Government-blue?style=for-the-badge)](https://up.gov.in/)
+[![Application Guide](https://img.shields.io/badge/आवेदन_गाइड-Read_Guide-FF6600?style=for-the-badge)](https://cmkamalup.in/apply-online.html)
 
 </div>
 
-## 🔐 सुरक्षा एवं गोपनीयता | Safety & Privacy
+---
 
-- अपना आधार नंबर या OTP GitHub पर साझा न करें।
-- बैंक खाते की जानकारी केवल अधिकृत सरकारी प्रक्रिया में दें।
-- योजना की स्वीकृति के झूठे वादों से सावधान रहें।
-- पात्रता, आवेदन और भुगतान की अंतिम पुष्टि सरकारी पोर्टल से करें।
+## 🔍 CM Kamal Yojana Status Check
 
-## 🤝 About This Organization
+आवेदन जमा करने के बाद उसकी स्थिति सरकारी पोर्टल से जांच सकते हैं।
 
-This GitHub organization supports the development and maintenance of accessible citizen information resources.
+1. सरकारी वेबसाइट खोलें।
+2. आवेदन की स्थिति वाले विकल्प पर जाएं।
+3. अपनी आवेदन संख्या एवं मांगी गई जानकारी दर्ज करें।
+4. स्क्रीन पर प्रदर्शित वर्तमान स्थिति देखें।
+
+👉 [Application Status Check Guide](https://cmkamalup.in/cm-kamal-yojana-status-check.html)
+
+## ❌ आवेदन रिजेक्ट होने पर क्या करें?
+
+यदि आवेदन अस्वीकृत होता है, तो निम्नलिखित जानकारी की जांच करें:
+
+- आधार और वोटर आईडी में नाम की वर्तनी।
+- पात्रता संबंधी विवरण।
+- फैमिली आईडी की जानकारी।
+- बैंक खाता एवं DBT की स्थिति।
+- आवेदन में किसी प्रकार की त्रुटि।
+
+सरकारी पोर्टल पर उपलब्ध अस्वीकृति का कारण देखें और अधिकृत सहायता केंद्र से सुधार की प्रक्रिया समझें।
+
+👉 [Form Rejection Help Guide](https://cmkamalup.in/form-rejected.html)
+
+---
+
+## 🏦 DBT एवं बैंक खाता
+
+Direct Benefit Transfer के माध्यम से स्वीकृत आर्थिक सहायता सीधे लाभार्थी के बैंक खाते में भेजी जाती है।
+
+बैंक से जांचें:
+
+- बैंक खाता सक्रिय है या नहीं।
+- आधार सीडिंग पूरी है या नहीं।
+- NPCI मैपिंग एवं DBT की स्थिति क्या है।
+
+DBT सक्रिय होने का अर्थ आवेदन की स्वीकृति या भुगतान की गारंटी नहीं है।
+
+---
+
+## 🔗 Important Links
+
+| सेवा | लिंक |
+|---|---|
+| योजना की पूरी जानकारी | [Click Here](https://cmkamalup.in/) |
+| सरकारी आवेदन पोर्टल | [Click Here](https://cmkamal.up.gov.in/) |
+| ऑनलाइन आवेदन गाइड | [Click Here](https://cmkamalup.in/apply-online.html) |
+| पात्रता जांच | [Click Here](https://cmkamalup.in/eligibility.html) |
+| दस्तावेज सूची | [Click Here](https://cmkamalup.in/documents.html) |
+| आवेदन स्टेटस गाइड | [Click Here](https://cmkamalup.in/cm-kamal-yojana-status-check.html) |
+| फॉर्म रिजेक्शन गाइड | [Click Here](https://cmkamalup.in/form-rejected.html) |
+| उत्तर प्रदेश सरकार | [Click Here](https://up.gov.in/) |
+| मतदाता सूची जांच | [Click Here](https://voters.eci.gov.in/) |
+| हमारे बारे में | [Click Here](https://cmkamalup.in/about-us.html) |
+
+---
+
+## ❓ Frequently Asked Questions (FAQs)
+
+<details>
+<summary><b>CM Kamal Yojana क्या है?</b></summary>
+
+यह उत्तर प्रदेश की पात्र महिलाओं के स्वरोजगार और आर्थिक आत्मनिर्भरता को प्रोत्साहित करने वाली योजना है।
+
+</details>
+
+<details>
+<summary><b>CM Kamal Yojana में कितने पैसे मिलेंगे?</b></summary>
+
+घोषित अनुदान ₹20,000 है, जिसे निर्धारित शर्तों के अनुसार दो किस्तों में प्रदान किया जाना है।
+
+</details>
+
+<details>
+<summary><b>पहली किस्त कब मिलेगी?</b></summary>
+
+25 दिसंबर 2026 के आसपास पहली किस्त जारी करने का लक्ष्य बताया गया है। वास्तविक भुगतान सरकारी स्वीकृति, सत्यापन और DBT प्रक्रिया पर निर्भर करेगा।
+
+</details>
+
+<details>
+<summary><b>योजना की आयु सीमा क्या है?</b></summary>
+
+घोषित आयु सीमा 1 जनवरी 2027 को 18 से 60 वर्ष है।
+
+</details>
+
+<details>
+<summary><b>ऑनलाइन आवेदन कहां करें?</b></summary>
+
+सरकारी वेबसाइट https://cmkamal.up.gov.in/ पर आवेदन करें।
+
+</details>
+
+<details>
+<summary><b>क्या cmkamalup.in सरकारी वेबसाइट है?</b></summary>
+
+नहीं। यह एक स्वतंत्र नागरिक सूचना एवं मार्गदर्शन वेबसाइट है।
+
+</details>
+
+---
+
+## 🛡️ Fraud Alert & Safety
+
+> [!WARNING]
+> किसी भी अनधिकृत व्यक्ति या वेबसाइट को आधार नंबर, OTP, बैंक विवरण या पैसे न दें। योजना की स्वीकृति अथवा किस्त दिलाने के झूठे वादों से सावधान रहें।
+
+## 📚 सूचना के स्रोत
+
+- [CM KAMAL सरकारी पोर्टल](https://cmkamal.up.gov.in/)
+- [उत्तर प्रदेश सरकार](https://up.gov.in/)
+- [CM Kamal Yojana Citizen Guide](https://cmkamalup.in/)
+
+जानकारी की समीक्षा: 20 दिसंबर 2026
 
 ## ⚠️ Disclaimer
 
-CMKamalUP.in is an independent informational website. We do not represent the Government of Uttar Pradesh, accept government scheme applications or process scheme payments.
+यह GitHub Organization और cmkamalup.in एक स्वतंत्र नागरिक सूचना परियोजना है। इसका उत्तर प्रदेश सरकार या किसी सरकारी विभाग से आधिकारिक संबंध होने का दावा नहीं है।
+
+यहां प्रकाशित जानकारी केवल शैक्षणिक एवं जनसहायता के उद्देश्य से है। योजना की पात्रता, लाभ, आवेदन प्रक्रिया, किस्त एवं भुगतान संबंधी अंतिम जानकारी सरकारी पोर्टल से प्राप्त करें।
 
 ---
 
 <div align="center">
 
-### सशक्त महिला • आत्मनिर्भर उत्तर प्रदेश
+## 🌸 सशक्त महिला — आत्मनिर्भर उत्तर प्रदेश
 
-**Empowered Women • Self-Reliant Uttar Pradesh**
+**Women Empowerment | Self-Employment | Digital Awareness**
 
-🌐 [www.cmkamalup.in](https://cmkamalup.in/)
+[![Visit Website](https://img.shields.io/badge/Visit-www.cmkamalup.in-FF6600?style=for-the-badge)](https://cmkamalup.in/)
 
-© 2026 CM Kamal Yojana UP Guide
+© 2026 CM Kamal Yojana UP Citizen Guide
 
 </div>
